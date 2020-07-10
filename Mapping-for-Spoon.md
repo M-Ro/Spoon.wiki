@@ -9,4 +9,5 @@
 * Select **Apply** and **OK** to close the **preferences** dialog. Select **OK** from the **Select Game** dialog
 
 * Select the **Mods** pane from the bottom right of the interface and enable the **data** mod. See the screenshot below for where to click
+
 ![Mods pane location](https://i.imgur.com/SFC1MAb.png)
